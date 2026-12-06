@@ -284,6 +284,8 @@ Standalone platforms focused on measuring how your brand appears in AI-generated
 
 - **[Dageno AI](https://dageno.ai)** - AI visibility and LLM tracking platform.
 
+- **[DevTune](https://devtune.ai/)** - Tracks brand citations and share of voice across AI platforms, measures AI crawler and referral traffic, and ranks fixes with before-and-after results. 14-day free trial; paid plans from $99/mo (Plus $99/mo, Pro $249/mo, Agency $199/client/mo, Enterprise from $599/mo). Covers ChatGPT, Perplexity, Gemini, Google AI Mode, Google AI Overviews, Microsoft Bing Copilot, plus Claude and Grok on Enterprise.
+
 - **[Essio](https://essio.ai)** - AI-search optimization platform: track and optimize brand visibility across AI assistants.
 
 - **[FalconRank.ai](https://falconrank.ai/)** - Instant rankings across Google AI Overviews, ChatGPT, Gemini, and more. Rolls everything into a single "AI Visibility Score" for easy benchmarking.
