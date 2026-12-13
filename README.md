@@ -74,6 +74,8 @@ Tools that go beyond monitoring: they identify gaps **and** help you fix them wi
 
 - **[Botric](https://botric.ai)** - GEO platform with AI visibility tracking and optimization.
 
+- **[Chargezen One AEO](https://chargezen.com/one/aeo)** - Full-stack AEO, AI crawler analytics, and Citation Outreach platform covering ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews across all tiers. Includes Cloudflare/Edge AI bot logs, GSC/GA4/Bing fusion, 3-gate Anti-Slop publishing with automatic IndexNow, MCP/API access, and a free [llms.txt & AI crawler validator](https://chargezen.com/tools/llms-txt-and-ai-crawler-validator). $19 one-time 7-day teaser, $99/mo BYOK (0 Finn credits/run), $199/mo Managed Pro, $349/mo Agency Unlimited (unlimited workspaces, 250 white-label scorecards).
+
 - **[Clearscope](https://clearscope.io)** - SEO content optimization expanded to monitor discoverability in Google and ChatGPT.
 
 - **[Datagum](https://datagum.ai)** - Auto-generated brand book, JSON-LD generator, and citation analyzer.
