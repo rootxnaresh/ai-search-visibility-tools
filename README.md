@@ -318,6 +318,8 @@ Standalone platforms focused on measuring how your brand appears in AI-generated
 
 - **[Heeb.ai](https://heeb.ai/)** - LLM Mentions API offering structured SEO intelligence, sentiment detection, citation insights, and visibility scoring. Designed for teams building GEO monitoring into their own workflows.
 
+- **[iPand](https://ipand.io)** - Daily AI visibility tracking across ChatGPT, Gemini, Perplexity, Copilot, Google AI Overviews, AI Mode, Claude, Mistral and Grok, depending on plan. Shows who is named instead of you and which sources AI engines cite, with weekly GEO recommendations and Google Analytics 4 and Search Console data on AI traffic. From €89/mo, 7-day free trial without a card.
+
 - **[Justblank](https://justblank.io)** - Tracks and grows visibility across ChatGPT, Perplexity, Claude, and Gemini.
 
 - **[Knowatoa](https://knowatoa.com/)** - One-click scan showing how key AI models answer the questions that drive your sales funnel. Flags business-critical gaps. Strong sentiment analysis using the "BISCUIT Framework" for understanding AI brand positioning. From $59/mo.
