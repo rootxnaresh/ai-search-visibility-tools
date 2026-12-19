@@ -522,6 +522,8 @@ Traditional SEO tools that have added AI search visibility as a native layer - u
 
 - **[AutoGEO](https://github.com/cxcscmu/AutoGEO)** - Open-source automated framework from Carnegie Mellon University that learns what generative search engines prefer and rewrites content accordingly. Achieves up to 50% improvement in generative search visibility while maintaining engine utility. API version with no additional service fees.
 
+- **[CertLocal](https://certlocal.co.uk)** - Free 5-engine AI visibility audit for UK local businesses across ChatGPT, Perplexity, Google AI Mode, Claude and Meta Muse, plus a free AI crawler checker and llms.txt generator. Complete AI Fix Pack: £199 one-time (£39.99 promotional price until 7 January 2027).
+
 - **[Elmo](https://elmohq.com)** - Open-source AEO and AI visibility tracker; use the hosted cloud or self-host.
 
 - **[Gumshoe AI](https://gumshoe.ai/)** - Free tier includes 3 complete report runs. Persona-based prompt generation and AI visibility research. Pay-as-you-go at $0.10/run after that.
