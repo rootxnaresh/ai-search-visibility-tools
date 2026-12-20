@@ -35,6 +35,7 @@ Top tools compared by use case, engine coverage, and pricing.
 |------|----------|-----------------|-----------|------------|
 | [AIclicks](https://aiclicks.io/) | Optimization + done-for-you | GPT, PPX, CLU, GRK, AIO, DS, Meta | ✗ | Custom |
 | [AthenaHQ](https://athenahq.ai/) | Growth-stage SaaS GEO | GPT, PPX, AIO, AI Mode, GEM, CLU, COP, GRK | ✓ Free report | Custom enterprise |
+| [Bellwether by Chargezen](https://chargezen.com/bellwether) | Closed-loop AEO, BYOK & agencies | GPT, PPX, GEM, CLU, AIO, COP | ✓ Free audit | $99/mo (BYOK) |
 | [Frase](https://frase.io/) | Monitor + fix in one workflow | GPT, PPX, CLU, GEM, AIO | ✓ 7-day trial | $39/mo |
 | [Gumshoe AI](https://gumshoe.ai/) | Persona-based prompt research | PPX, GEM, GPT, CLU | ✓ 3 free runs | Pay-as-you-go ($0.10/run) |
 | [Nightwatch](https://nightwatch.io/) | AI + traditional SEO combined | GPT, CLU, PPX, AIO | ✓ 14-day trial | $32/mo |
@@ -57,6 +58,8 @@ Tools that go beyond monitoring: they identify gaps **and** help you fix them wi
 - **[AIclicks](https://aiclicks.io/)** - AI Search Visibility Tracking & Optimization Tool. AI agents generate content and act on optimization opportunities at scale. Covers ChatGPT, Perplexity, Claude, Grok, Google AI Overviews, DeepSeek, and Meta AI. Includes done-for-you plans for AI SEO and Reddit marketing. Agency partner program with revenue share and client matching. Custom pricing.
 
 - **[AirOps](https://airops.com)** - AEO and content engineering platform for AI discovery.
+
+- **[Bellwether by Chargezen](https://chargezen.com/bellwether)** - AEO & consensus intelligence platform uniting multi-LLM citation tracking (ChatGPT, Claude included on every tier, Perplexity, Gemini, Google AI Mode, Bing Copilot Search), real-time social listening, CDN AI bot logs, pre-verified off-site citation outreach, and Remote MCP. Free public audit at [chargezen.com/bellwether/report](https://chargezen.com/bellwether/report), $99/mo Brand BYOK (0% token markup), $199/mo Pro, and $349/mo Agency Unlimited.
 
 - **[Alli AI](https://alliai.com)** - Automated technical and on-page SEO platform with AI search visibility and AEO/GEO automation.
 
