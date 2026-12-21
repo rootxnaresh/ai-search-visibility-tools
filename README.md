@@ -536,6 +536,8 @@ Traditional SEO tools that have added AI search visibility as a native layer - u
 
 - **[RankLens](https://ranklens.seovendor.co)** - Public sector leaderboards of AI brand visibility, from SEO Vendor.
 
+- **[SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp)** - MIT-licensed open-source MCP server for Claude Code, Codex, and Cursor with 4 free zero-key local audits (16 AI crawler robots.txt & llms.txt, XML sitemap, raw SSR Meta/JSON-LD/structure) plus optional SupaSEO Cloud 12-engine AI citation tracking.
+
 - **[Trakkr.ai](https://trakkr.ai/)** - Currently free in beta. Daily prompt generation and brand tracking across the five biggest LLMs. 60-second setup.
 
 ---
