@@ -70,6 +70,8 @@ Tools that go beyond monitoring: they identify gaps **and** help you fix them wi
 
 - **[BabyLoveGrowth](https://www.babylovegrowth.ai)** - Autopilot AI content, backlinks, and a Reddit agent for ranking in Google and ChatGPT.
 
+- **[Bellwether by Chargezen](https://chargezen.com/bellwether)** - Full-stack AEO, AI crawler analytics, social listening, and Citation Outreach platform covering 8 engines (ChatGPT, Claude on every tier, Perplexity, Gemini, Google AI Mode, AI Overviews, Bing Copilot, Meta AI). Includes a free instant [AI visibility audit](https://chargezen.com/bellwether/report), Cloudflare/Edge AI bot logs, GSC/GA4/Bing fusion, 3-gate Anti-Slop publishing with automatic IndexNow, MCP/API access, and a free [llms.txt & AI crawler validator](https://chargezen.com/tools/llms-txt-and-ai-crawler-validator). $19 one-time 7-day teaser (5,000 managed Finn credits), $99/mo Own Keys / BYOK (0 Finn credits/run on ChatGPT/Claude/Perplexity/Gemini), $199/mo Managed Pro, $349/mo Agency Unlimited (unlimited workspaces, 250 white-label scorecards).
+
 - **[Bonemeal](https://bonemeal.ai)** - Growth-marketing agents for SEO and AI search; positions itself as an Ahrefs Brand Radar alternative.
 
 - **[Botric](https://botric.ai)** - GEO platform with AI visibility tracking and optimization.
